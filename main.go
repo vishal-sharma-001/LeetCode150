@@ -11,4 +11,11 @@ func leetcode150() {
 	removeDuplicatesTest()
 	removeDuplicatesIITest()
 	majorityElementTests()
+	
+	//Day 2
+	RotateArrayTest()
+	bestTimeToByAndSellStocksTest()
+	bestTimeToByAndSellStocksIITest()
+	jumpGameTest()
+	jumpGameIITest()
 }
